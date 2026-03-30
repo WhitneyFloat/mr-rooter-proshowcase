@@ -1,0 +1,84 @@
+.device-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f2f5;
+  padding: 40px 0;
+}
+
+.device-bezel {
+  width: 390px; /* iPhone 13/14 width approx */
+  height: 844px; /* iPhone 13/14 height approx */
+  background: #111;
+  border-radius: 48px;
+  padding: 12px;
+  box-shadow: 0 50px 100px -20px rgba(0,0,0,0.25), 
+              0 30px 60px -30px rgba(0,0,0,0.3);
+  position: relative;
+  overflow: hidden;
+  border: 4px solid #333;
+}
+
+.device-screen {
+  background: white;
+  width: 100%;
+  height: 100%;
+  border-radius: 36px;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.status-bar {
+  height: 44px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px;
+  background: transparent;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  font-size: 14px;
+  font-weight: 600;
+  color: white; /* Default to white for the red header */
+}
+
+.status-icons {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.app-content {
+  flex: 1;
+  overflow-y: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-content::-webkit-scrollbar {
+  display: none;
+}
+
+.home-indicator {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 5px;
+  background-color: rgba(0, 0, 0, 0.15);
+  border-radius: 10px;
+  z-index: 1001;
+}
+
+/* Adjustments for white backgrounds */
+.dark-status .status-bar {
+  color: #000;
+}

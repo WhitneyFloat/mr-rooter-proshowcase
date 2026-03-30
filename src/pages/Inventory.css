@@ -1,0 +1,184 @@
+.inventory-page {
+  background-color: #fff;
+  min-height: 100vh;
+}
+
+.inventory-nav-header {
+  background-color: var(--primary-blue);
+  padding: 44px 20px 24px;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+.header-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  margin-bottom: 24px;
+}
+
+.header-top-row h2 {
+  font-size: 18px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.inventory-search-wrap {
+  padding: 0 4px;
+}
+
+.search-pill {
+  background: white;
+  border-radius: 12px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.search-pill input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  font-weight: 500;
+  color: #333;
+}
+
+.search-pill input::placeholder {
+  color: #999;
+}
+
+.chips-container {
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+  padding: 24px 20px 16px;
+  scrollbar-width: none;
+}
+
+.chips-container::-webkit-scrollbar {
+  display: none;
+}
+
+.inventory-chip {
+  padding: 8px 20px;
+  border-radius: 20px;
+  border: 1.5px solid #eee;
+  background: white;
+  white-space: nowrap;
+  font-size: 14px;
+  font-weight: 700;
+  color: #666;
+}
+
+.chip-active {
+  background: var(--primary-red);
+  color: white;
+  border-color: var(--primary-red);
+}
+
+.inventory-content-list {
+  padding: 0 20px;
+}
+
+.inventory-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.inventory-thumb {
+  width: 100px;
+  height: 100px;
+  border-radius: 12px;
+  background-color: #f7f9fb;
+  overflow: hidden;
+}
+
+.inventory-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 10px;
+}
+
+.inventory-info-block {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.inventory-item-name {
+  font-size: 16px;
+  font-weight: 800;
+  color: #333;
+  margin: 0;
+}
+
+.inventory-status-pill {
+  font-size: 11px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 6px;
+  width: fit-content;
+}
+
+.status-ok {
+  background-color: #e6fcf5;
+  color: #0ca678;
+}
+
+.status-low {
+  background-color: #fff5f5;
+  color: #fa5252;
+}
+
+.inventory-qty-panel {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.qty-action-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background-color: #f1f3f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary-blue);
+  padding: 0;
+  border: none;
+}
+
+.qty-number {
+  font-size: 18px;
+  font-weight: 800;
+  min-width: 30px;
+  text-align: center;
+}
+
+.inventory-floating-btn {
+  padding: 24px 20px;
+  background: linear-gradient(to top, white 80%, rgba(255,255,255,0));
+  margin-bottom: 80px; /* Space for nav */
+}
+
+.full-blue-btn {
+  width: 100%;
+  background-color: var(--primary-blue);
+  color: white;
+  padding: 18px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 800;
+  box-shadow: 0 4px 12px rgba(0, 84, 164, 0.2);
+}

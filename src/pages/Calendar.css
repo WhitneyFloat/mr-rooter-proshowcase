@@ -1,0 +1,158 @@
+.calendar-page {
+  background-color: var(--white);
+  min-height: 100vh;
+}
+
+.calendar-top-bar {
+  padding: 50px 24px 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #f8fafc;
+}
+
+.logo-tiny {
+  height: 28px;
+  object-fit: contain;
+}
+
+.calendar-month {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.calendar-month h2 {
+  font-size: 18px;
+  font-weight: 800;
+  color: #333;
+  margin: 0;
+}
+
+.week-strip {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 12px;
+  border-bottom: 1px solid #f0f3f6;
+  background-color: #fff;
+}
+
+.day-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 10px;
+  min-width: 48px;
+  border-radius: 12px;
+}
+
+.day-column.is-active {
+  background-color: var(--primary-blue);
+  color: white;
+}
+
+.day-abbr {
+  font-size: 11px;
+  font-weight: 700;
+  opacity: 0.8;
+}
+
+.day-number {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.time-grid {
+  flex: 1;
+  position: relative;
+  padding-top: 10px;
+  overflow-y: auto;
+  height: 600px;
+}
+
+.time-row {
+  display: flex;
+  align-items: center;
+  height: 80px;
+}
+
+.time-label {
+  width: 70px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #999;
+  text-align: right;
+  padding-right: 12px;
+}
+
+.time-divider {
+  flex: 1;
+  border-top: 1px solid #f3f6f9;
+}
+
+/* Job Card Calendar Style */
+.job-card-calendar {
+  position: absolute;
+  left: 70px;
+  right: 16px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+  display: flex;
+  color: white;
+}
+
+.blue-job { background-color: var(--primary-blue); }
+.red-job { background-color: var(--primary-red); }
+
+.job-card-inner {
+  padding: 18px;
+  width: 100%;
+}
+
+.job-card-top {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.job-avatar-wrapper img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+.job-card-main {
+  flex: 1;
+}
+
+.job-card-title {
+  font-size: 15px;
+  font-weight: 800;
+  margin: 0 0 4px 0;
+}
+
+.job-card-subtitle {
+  font-size: 13px;
+  font-weight: 600;
+  opacity: 0.9;
+  margin-bottom: 2px;
+}
+
+.job-card-addr {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.payout-row {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255,255,255,0.25);
+  font-size: 12px;
+}
+
+.job-chevron {
+  opacity: 0.8;
+}
