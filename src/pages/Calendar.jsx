@@ -23,7 +23,7 @@ const Calendar = () => {
   return (
     <div className="calendar-page animate-fade-in">
       <header className="calendar-top-bar">
-        <img src="/public/assets/Mr Rooter Logo.png" alt="Mr. Rooter logo" className="logo-tiny" />
+        <img src="/assets/mr-rooter-header-logo.png" alt="Mr. Rooter logo" className="logo-tiny" />
         <div className="calendar-month">
           <h2>August 2026</h2>
           <ChevronDown size={20} color="#333" strokeWidth={2.5} />

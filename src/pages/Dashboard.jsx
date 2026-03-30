@@ -28,7 +28,7 @@ const Dashboard = () => {
       <header className="brand-header">
         <div className="header-top-spacer"></div>
         <div className="brand-header-content">
-          <img src="/public/assets/Mr Rooter Logo.png" alt="Mr. Rooter logo" className="logo" />
+          <img src="/assets/mr-rooter-header-logo.png" alt="Mr. Rooter logo" className="logo" />
           <div className="header-icons">
              <div className="notification-wrapper">
                <Bell size={26} color="white" />
